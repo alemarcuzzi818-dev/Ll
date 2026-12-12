@@ -18,3 +18,6 @@ Desde esta carpeta, con Java 17 y Gradle 8.1 o superior:
 `gradle build`
 
 El JAR se genera en `build/libs/`.
+
+
+Build is automated with GitHub Actions on every push.
