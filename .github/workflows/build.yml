@@ -19,7 +19,7 @@ jobs:
           gradle-version: '8.8'
       - name: Build mod
         working-directory: SupermanMod
-        run: gradle build --no-daemon
+        run: gradle build --no-daemon --refresh-dependencies --stacktrace --info
       - name: Upload mod JAR
         uses: actions/upload-artifact@v4
         with:
