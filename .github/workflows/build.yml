@@ -14,6 +14,15 @@ jobs:
         with:
           distribution: temurin
           java-version: '17'
+      - name: Diagnose Forge Maven artifact
+        shell: bash
+        run: |
+          set -euxo pipefail
+          url="https://maven.minecraftforge.net/net/minecraftforge/forge/1.20.1-47.2.9/forge-1.20.1-47.2.9-userdev.jar"
+          curl -sS -L --max-redirs 10 -D /tmp/forge-headers.txt -o /tmp/forge-userdev.jar "$url"
+          cat /tmp/forge-headers.txt
+          file /tmp/forge-userdev.jar
+          unzip -t /tmp/forge-userdev.jar
       - uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: '8.8'
