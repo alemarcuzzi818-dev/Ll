@@ -1,6 +1,6 @@
 # Superman Mod
 
-Mod para Minecraft Java 1.20.1 con Forge 47.2.9 y Java 17.
+Mod para Minecraft Java 1.20.1 con Forge 47.2.8 y Java 17.
 
 ## Controles predeterminados
 - G: activar/desactivar transformación
